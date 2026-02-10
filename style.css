@@ -1,0 +1,79 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #141e30, #243b55);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: "Segoe UI", sans-serif;
+}
+
+.game {
+    background: #1e1e2f;
+    padding: 22px;
+    border-radius: 16px;
+    text-align: center;
+    color: #fff;
+    width: 320px;
+    box-shadow: 0 20px 45px rgba(0,0,0,0.4);
+}
+
+.status {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+.board {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    margin: 15px 0;
+}
+
+.cell {
+    height: 90px;
+    background: #2f3640;
+    font-size: 36px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+.cell:hover {
+    background: #3d3d5c;
+}
+
+.cell.win {
+    background: #10ac84;
+}
+
+.score {
+    display: flex;
+    justify-content: space-around;
+    margin-bottom: 10px;
+}
+
+button {
+    padding: 8px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #ff9f43;
+    color: #fff;
+    cursor: pointer;
+}
+
+@media (max-width: 480px) {
+    .game {
+        width: 90%;
+    }
+    .cell {
+        height: 75px;
+        font-size: 30px;
+    }
+}
